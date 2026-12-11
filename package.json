@@ -4,13 +4,17 @@
   "private": true,
   "type": "module",
   "packageManager": "pnpm@10.33.0",
-  "engines": { "node": ">=24 <25" },
+  "engines": {
+    "node": ">=24 <25"
+  },
   "scripts": {
     "dev": "next dev",
     "build": "next build --webpack",
     "start": "next start",
     "test": "node --test test/*.test.ts",
-    "typecheck": "next typegen && tsc --noEmit"
+    "typecheck": "next typegen && tsc --noEmit",
+    "lint": "oxlint --config .oxlintrc.json --deny-warnings app src test scripts",
+    "check:lint-policy": "node scripts/check-lint-policy.ts"
   },
   "dependencies": {
     "next": "16.3.4",
@@ -21,6 +25,7 @@
     "@types/node": "^24.0.0",
     "@types/react": "^19.2.0",
     "@types/react-dom": "^19.2.0",
+    "oxlint": "1.97.0",
     "typescript": "~5.9.3"
   }
 }
