@@ -1,0 +1,14 @@
+:root {
+  color-scheme: light;
+  --paper: #f8f6ef;
+  --ink: #193e36;
+  --line: #b9c2b6;
+  --muted: #435b52;
+  font-family: system-ui, sans-serif;
+  color: var(--ink);
+  background: var(--paper);
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+a { color: inherit; }
+a:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
