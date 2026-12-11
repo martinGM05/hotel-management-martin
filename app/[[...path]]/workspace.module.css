@@ -1,0 +1,10 @@
+.shell { max-width: 72rem; margin: auto; padding: 0 clamp(1rem, 5vw, 4rem); }
+.bar { display: flex; align-items: center; justify-content: space-between; gap: 1rem; border-bottom: 1px solid var(--line); padding-block: 1.25rem; }
+.bar strong { font: 600 1.4rem Georgia, serif; }
+.bar nav { display: flex; gap: .75rem; }
+.bar a { padding-block: .65rem; text-underline-offset: .3rem; }
+.bar a:not([aria-current]) { text-decoration: none; }
+.bar a:hover { text-decoration: underline; }
+.content { padding-block: clamp(4rem, 14vh, 9rem); }
+.content h1 { max-width: 14ch; margin: 0; font: 500 clamp(2.8rem, 7vw, 6rem)/1.04 Georgia, serif; }
+.content p { margin-top: 2rem; color: var(--muted); line-height: 1.6; }
