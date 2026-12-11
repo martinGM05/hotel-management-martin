@@ -7,3 +7,11 @@ coverage/
 
 *.tsbuildinfo
 next-env.d.ts
+
+# Installed agent skills and generated local registries
+/.agents/skills/
+/.claude/skills/
+/.codeartsdoer/skills/
+/.hermes/skills/
+/.atl/.skill-registry.cache.json
+/.atl/skill-registry.md
