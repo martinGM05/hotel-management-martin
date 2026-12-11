@@ -25,3 +25,11 @@ Next.js provides routing, SSR and the production server. React defines the
 views; React DOM renders them. TypeScript and the Node, React and React DOM
 type definitions are development-only. Tests use Node's built-in runner.
 Oxlint, Storybook and mock API tooling belong to their own backlog items.
+
+## Synthetic directory preview
+
+Open /preview (Spanish) or /en/preview (English) for the standalone design
+preview. Search by staff name or department using the URL query parameter q;
+expand an assignment for details. All records are fictional. This preview does
+not read accounts, grant access, or contact a backend. The typed screen stories
+exercise full, filtered and empty states; the runnable catalog is tracked in #12.

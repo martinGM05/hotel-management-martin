@@ -9,13 +9,13 @@ export const catalogs = {
   es: {
     name: 'Recepción',
     heading: 'Espacio de trabajo del hotel',
-    description: 'El directorio del personal todavía no está disponible.',
+    description: 'Consulta una muestra del directorio con personal ficticio.',
     navigation: 'Idioma',
   },
   en: {
     name: 'Front desk',
     heading: 'Hotel workspace',
-    description: 'The staff directory is not available yet.',
+    description: 'Explore a sample directory with fictional staff.',
     navigation: 'Language',
   },
 } satisfies Record<'es' | 'en', WorkspaceCopy>;
